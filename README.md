@@ -1,16 +1,18 @@
-## Hi there 👋
+# Yo, I'm GerdaIswahyudi6096 🧪
 
-<!--
-**GerdaIswahyudi6096/GerdaIswahyudi6096** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Indie hacker.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Kotlin`
+- `Java & Kotlin`
+- `C`
+- `OCaml`
+- `Perl`
+- `R`
+- `Python`
+- performance
+- CSS
+- debugging
+- ⚡ Into hot sauce
+- 📍 Based in Philippines
+- 🎯 Interested in performance and CSS
+- 🌱 Learning Dutch and Estonian
